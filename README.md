@@ -1,5 +1,8 @@
 # Pinterest-Style Image Gallery
 
+**GitHub Repository:** [https://github.com/harshita552/pinterest-gallery](https://github.com/harshita552/pinterest-gallery)  
+**Live Demo (Netlify):** [https://Pinterest-style-gallery.netlify.app](https://Pinterest-style-gallery.netlify.app)
+
 A responsive Pinterest-style image gallery built with React, Vite, and Tailwind CSS. Fetches high-quality images from the Unsplash API with infinite scroll, search, recent keywords, and pagination support.
 
 ---
@@ -79,19 +82,19 @@ pinterest-gallery/
 ├─ tailwind.config.js
 └─ vite.config.js
 
-
 ---
 
 ## Setup & Installation
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/pinterest-gallery.git
+   git clone https://github.com/harshita552/pinterest-gallery.git
    cd pinterest-gallery
 
    npm install
 # or
    yarn
+
 
 2. Create a .env file in the root and add your Unsplash API key:
 
